@@ -91,4 +91,3 @@ Builds/VisualStudio2015/*.sdf
 *.pdb
 .vs/
 node_modules
-config.bat
